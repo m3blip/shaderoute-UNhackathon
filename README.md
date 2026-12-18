@@ -1,5 +1,5 @@
 # 🌳 ShadeRoute
-
+Finds the shadiest, coolest walking route in Manhattan. Top 6 finalist at the UN x Health in Climate AI Hackathon.
 Walking routes that dodge the sun and the smog, not just the distance.
 
 Walking apps optimize for time. They do not care that the sunny side of a NYC

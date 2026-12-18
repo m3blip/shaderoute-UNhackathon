@@ -1,0 +1,14 @@
+od_pair_id,path_id,segment_id,departure_time,street_aqi,background_us_aqi,background_pm2_5,background_scope,background_source_date,traffic_level,pollution_index,pollution_method,estimated
+bryant_park_to_grand_central,p1,p1-s1,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,existing_traffic_label_fallback,True
+bryant_park_to_grand_central,p1,p1-s2,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,medium,0.5,osm_road_class_proxy,True
+bryant_park_to_grand_central,p1,p1-s3,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,osm_road_class_proxy,True
+bryant_park_to_grand_central,p2,p2-s1,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,medium,0.5,osm_road_class_proxy,True
+bryant_park_to_grand_central,p2,p2-s2,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,medium,0.5,osm_road_class_proxy,True
+bryant_park_to_grand_central,p2,p2-s3,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,osm_road_class_proxy,True
+bryant_park_to_grand_central,p3,p3-s1,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,existing_traffic_label_fallback,True
+bryant_park_to_grand_central,p3,p3-s2,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,osm_road_class_proxy,True
+bryant_park_to_grand_central,p3,p3-s3,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,high,0.9,osm_road_class_proxy,True
+union_square_to_washington_square,p1,p1-s1,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,medium,0.5,existing_traffic_label_fallback,True
+union_square_to_washington_square,p1,p1-s2,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,medium,0.5,existing_traffic_label_fallback,True
+union_square_to_washington_square,p2,p2-s1,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,low,0.15,existing_traffic_label_fallback,True
+union_square_to_washington_square,p2,p2-s2,2026-07-15T13:00:00,,91.0,21.1,city-scale grid snapshot,2026-07-15,low,0.15,existing_traffic_label_fallback,True

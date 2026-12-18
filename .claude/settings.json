@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/sync_agent_docs.sh --hook 2>/dev/null || true",
+            "statusMessage": "Syncing CLAUDE.md <-> AGENTS.md"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/sync_agent_docs.sh --check >/dev/null 2>&1 || { echo 'CLAUDE.md and AGENTS.md differ. Run scripts/sync_agent_docs.sh --from <the file you edited> before stopping.' >&2; exit 2; }"
+          }
+        ]
+      }
+    ]
+  }
+}

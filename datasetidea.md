@@ -1,0 +1,12 @@
+I need this dataset curation for columns specifically:
+- building Dimensions
+- Sun Elevation
+- Sun Direction
+- Tree Cover
+- Waterpoints
+- Waterpoints (Bodegas, Water Coolers)
+- Bus Stops Shade
+- Temperature
+- Humidity
+- Subway Temperatures (AC?)
+- Air Quality Index (Street Granularity)

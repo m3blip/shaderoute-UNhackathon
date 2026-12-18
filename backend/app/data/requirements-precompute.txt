@@ -1,0 +1,5 @@
+# Offline tools only; never install these into backend/.venv.
+shapely>=2,<3
+pyproj>=3.6,<4
+requests>=2.32,<3
+laspy[lazrs]>=2.5,<3

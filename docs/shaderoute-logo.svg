@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 380" width="1180" height="380" role="img" aria-label="ShadeRoute">
+  <title>ShadeRoute</title>
+  <defs>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#37D59A"/>
+      <stop offset="0.55" stop-color="#2FC08A"/>
+      <stop offset="1" stop-color="#17976A"/>
+    </linearGradient>
+    <linearGradient id="walk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EAFBF3"/>
+      <stop offset="0.52" stop-color="#EAFBF3"/>
+      <stop offset="0.68" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#FFB03A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC93C" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFC93C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Mark: a canopy shading one half of a walk, sun on the other -->
+  <g>
+    <circle cx="190" cy="190" r="132" fill="url(#badge)"/>
+
+    <!-- sun, on the exposed side -->
+    <circle cx="258" cy="116" r="54" fill="url(#glow)"/>
+    <circle cx="258" cy="116" r="26" fill="#FFC93C"/>
+    <g stroke="#FFC93C" stroke-width="7" stroke-linecap="round">
+      <line x1="258" y1="66" x2="258" y2="52"/>
+      <line x1="300" y1="74" x2="310" y2="64"/>
+      <line x1="308" y1="116" x2="322" y2="116"/>
+      <line x1="300" y1="158" x2="310" y2="168"/>
+    </g>
+
+    <!-- the walk: pale where the canopy covers it, warm where it does not -->
+    <path d="M70 258 C 110 236, 150 292, 196 268 S 268 238, 312 262"
+          fill="none" stroke="url(#walk)" stroke-width="17" stroke-linecap="round"/>
+
+    <!-- tree casting the shade -->
+    <rect x="140" y="196" width="15" height="58" rx="7" fill="#0F7C56"/>
+    <circle cx="147" cy="164" r="52" fill="#EAFBF3"/>
+    <circle cx="106" cy="182" r="33" fill="#EAFBF3"/>
+    <circle cx="188" cy="184" r="31" fill="#EAFBF3"/>
+    <circle cx="147" cy="158" r="34" fill="#D6F5E6"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g font-family="'SF Pro Rounded','Avenir Next Rounded','Avenir Next','Nunito','Segoe UI',system-ui,-apple-system,sans-serif">
+    <text x="386" y="212" font-size="116" font-weight="800" letter-spacing="-2">
+      <tspan fill="#17976A">Shade</tspan><tspan fill="#2FC08A">Route</tspan>
+    </text>
+    <text x="392" y="268" font-size="34" font-weight="600" fill="#6D8A80" letter-spacing="0.4">
+      cooler, cleaner walks in NYC
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+backend/.venv
+frontend/lovable-ui/node_modules
+frontend/lovable-ui/.vercel
+frontend/lovable-ui.zip
+**/__pycache__

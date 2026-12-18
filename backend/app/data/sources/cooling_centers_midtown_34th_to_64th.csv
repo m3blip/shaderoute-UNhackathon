@@ -1,0 +1,22 @@
+osm_id,name,amenity_type,lat,lng,is_cooling_center_mocked
+368045855,Romanian Cultural Center,community_centre,40.7480509,-73.9760744,true
+2516845571,John Lovejoy Elliott Center,community_centre,40.7495468,-74.0014911,true
+2613889033,58th Street Library,library,40.7619839,-73.9691028,true
+2629371810,The Bentley Hotel,social_facility,40.7602216,-73.9581709,true
+2632491909,Roosevelt Island Library,library,40.7607808,-73.9507219,true
+2709702605,"Science, Industry and Business Library",library,40.7480891,-73.9828998,true
+2800174521,American Foundation for Blind,social_facility,40.7495759,-73.9923316,true
+4922089297,Community Board Five,community_centre,40.7514042,-73.99075,true
+4922094244,Community Board 4,community_centre,40.7575563,-73.9915067,true
+4922121048,Community Board Six Manhattan,community_centre,40.7525583,-73.9665176,true
+4922123353,Manhattan Community Board 8,community_centre,40.7629729,-73.9694446,true
+6201494599,NYPL 53rd Street,library,40.7608384,-73.9771415,true
+6407817396,Hope Lodge,social_facility,40.7489975,-73.9901532,true
+6703790487,Centre for Social Innovation,community_centre,40.7513331,-74.0063215,true
+7003280527,Cooperman Library,library,40.7675254,-73.9640647,true
+7003280529,Zabar Art Library,library,40.7686374,-73.9649416,true
+11206639507,Psychedelic Assembly,community_centre,40.7527893,-73.9715843,true
+11373309712,Alliance for Positive Change,social_facility,40.7500535,-73.9866945,true
+11867060986,Midtown Community Justice Center,social_facility,40.7650637,-73.9853191,true
+12459875827,Park Savoy Hotel,social_facility,40.7657395,-73.9787508,true
+12923850477,The Lionel Pincus and Princess Firyal Map Division,library,40.7533631,-73.9818191,true

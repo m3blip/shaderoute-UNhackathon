@@ -1,0 +1,523 @@
+{
+  "dataset": "2017 NYC Topobathy Lidar: New York",
+  "provider": "NOAA Digital Coast / City of New York",
+  "source_index": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/index.html",
+  "selection_index": "https://orthos.its.ny.gov/arcgis/rest/services/vector/las_indexes/MapServer/10",
+  "requested_bbox_wgs84": [
+    -73.995,
+    40.744,
+    -73.965,
+    40.769
+  ],
+  "retrieved_at": "2026-09-20T00:30:22.061842+00:00",
+  "acquisition_date": "2017-05-04",
+  "horizontal_crs": "NAD83(2011) / UTM zone 18N",
+  "vertical_datum": "NAVD88 using GEOID18, metres",
+  "format": "COPC LAZ",
+  "validation": "All compressed point records decoded; header point counts checked; SHA-256 recorded",
+  "tile_bounds_cover_requested_bbox": true,
+  "tiles": [
+    {
+      "file": "20170504_985210.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_985210.copc.laz",
+      "bytes": 86351343,
+      "sha256": "a2b4bd1e03b352b654988b6c71c9667b588964de6996303d26c0af06f880ef87",
+      "point_count": 12925428,
+      "classification_counts": {
+        "1": 11137102,
+        "2": 1787150,
+        "76": 1176
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        584647.7609892061,
+        4510720.42533087,
+        -3.8946862506348694
+      ],
+      "bounds_native_max": [
+        585418.1077752175,
+        4511490.7745607095,
+        209.29753498858975
+      ],
+      "bounds_wgs84": [
+        -73.99739587923146,
+        40.74299931288417,
+        -73.98816774260139,
+        40.75001765875558
+      ]
+    },
+    {
+      "file": "20170504_987210.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_987210.copc.laz",
+      "bytes": 88795585,
+      "sha256": "30d7b425c9330c6671a5381668c6c11931938479fb4fc6fa32746c4d0c315a75",
+      "point_count": 13159162,
+      "classification_counts": {
+        "1": 11348882,
+        "2": 1809234,
+        "76": 1046
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        585409.4774911625,
+        4510729.116152637,
+        -1.0633174403126802
+      ],
+      "bounds_native_max": [
+        586179.8144321319,
+        4511499.477854266,
+        455.76293195671826
+      ],
+      "bounds_wgs84": [
+        -73.98837393149358,
+        40.742998162227344,
+        -73.97914499754953,
+        40.75001731324664
+      ]
+    },
+    {
+      "file": "20170504_990210.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_990210.copc.laz",
+      "bytes": 98002136,
+      "sha256": "830261ad1a1660b02b2d5dfd09ba1169468bf6d87a5f00e06e1c91b374fb0840",
+      "point_count": 14841966,
+      "classification_counts": {
+        "1": 12154265,
+        "2": 2430040,
+        "17": 250454,
+        "9": 5174,
+        "10": 2033
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586171.2047024474,
+        4510737.78411507,
+        -7.1969948446184375
+      ],
+      "bounds_native_max": [
+        586941.4315199624,
+        4511508.14846395,
+        197.72683440413567
+      ],
+      "bounds_wgs84": [
+        -73.97935187474405,
+        40.74299610983527,
+        -73.9701233328459,
+        40.75001596672929
+      ]
+    },
+    {
+      "file": "20170504_992210.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_992210.copc.laz",
+      "bytes": 16624966,
+      "sha256": "945ca4f48b7cd8d52d4d9069ea43403196a80e4249ba383760d55515475d4f6c",
+      "point_count": 2837315,
+      "classification_counts": {
+        "1": 1984441,
+        "2": 657991,
+        "9": 127645,
+        "10": 4463,
+        "17": 62775
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586932.8975922687,
+        4510746.474663212,
+        -0.6109530162671604
+      ],
+      "bounds_native_max": [
+        587703.2481002397,
+        4511516.824121988,
+        173.01613463713025
+      ],
+      "bounds_wgs84": [
+        -73.97033023635537,
+        40.74299353447927,
+        -73.96109932004882,
+        40.75001396379837
+      ]
+    },
+    {
+      "file": "20170504_985212.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_985212.copc.laz",
+      "bytes": 84298763,
+      "sha256": "a052dfbf4bc8a3bbc97bbe525626c8144e3f56e6284abd4417ba968017e45d5a",
+      "point_count": 12852290,
+      "classification_counts": {
+        "1": 11078316,
+        "2": 1720325,
+        "76": 1681,
+        "17": 51968
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        584639.0675826543,
+        4511482.15837128,
+        -0.7875909747797394
+      ],
+      "bounds_native_max": [
+        585409.3970083935,
+        4512252.515627931,
+        332.0373626552652
+      ],
+      "bounds_wgs84": [
+        -73.99739578745148,
+        40.74986132115042,
+        -73.98816689206285,
+        40.756879740260224
+      ]
+    },
+    {
+      "file": "20170504_987212.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_987212.copc.laz",
+      "bytes": 90908918,
+      "sha256": "c8faa777310ef15443cbdbb3a9d79557b3b3db3804ab5e88e820340113f0f4cb",
+      "point_count": 13306925,
+      "classification_counts": {
+        "1": 11455530,
+        "2": 1849877,
+        "76": 1518
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        585400.7946367426,
+        4511490.826450431,
+        7.054683407187337
+      ],
+      "bounds_native_max": [
+        586171.1572489089,
+        4512261.190042257,
+        385.71107777653987
+      ],
+      "bounds_wgs84": [
+        -73.988372790302,
+        40.74985994889124,
+        -73.97914258843576,
+        40.7568791225454
+      ]
+    },
+    {
+      "file": "20170504_990212.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_990212.copc.laz",
+      "bytes": 88882787,
+      "sha256": "1435842824e7509a73227d50e7b10871aa9e9520815114151747885bd46f3156",
+      "point_count": 13018565,
+      "classification_counts": {
+        "1": 11094176,
+        "2": 1895015,
+        "17": 29374
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586162.5099431652,
+        4511499.529020321,
+        2.0191310300388174
+      ],
+      "bounds_native_max": [
+        586932.8705487886,
+        4512269.865162206,
+        324.67178866402884
+      ],
+      "bounds_wgs84": [
+        -73.97934994226584,
+        40.74985818668755,
+        -73.97011885576724,
+        40.75687780673289
+      ]
+    },
+    {
+      "file": "20170504_992212.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_992212.copc.laz",
+      "bytes": 86273104,
+      "sha256": "42c3227aba6e5aaef10c10dfc56b82efcaf4741dfc6828ea886d87f62a67df98",
+      "point_count": 12916256,
+      "classification_counts": {
+        "1": 10802491,
+        "2": 2027209,
+        "9": 45646,
+        "10": 3260,
+        "17": 37650
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586924.245428553,
+        4511508.170757659,
+        -1.2648608043877339
+      ],
+      "bounds_native_max": [
+        587694.59879585,
+        4512278.536265809,
+        277.7408167609541
+      ],
+      "bounds_wgs84": [
+        -73.97032687864782,
+        40.74985516948078,
+        -73.96109496197072,
+        40.75687574695148
+      ]
+    },
+    {
+      "file": "20170504_985215.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_985215.copc.laz",
+      "bytes": 93070800,
+      "sha256": "4def80a0f5bf248d876cea1a226ec8813ba08d9c587e5d927c3ecfc6dd7a1363",
+      "point_count": 14461100,
+      "classification_counts": {
+        "1": 12099691,
+        "2": 2158467,
+        "76": 379,
+        "17": 202563
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        584630.4196644699,
+        4512243.857447254,
+        -1.571075352664078
+      ],
+      "bounds_native_max": [
+        585400.7504939458,
+        4513014.215630144,
+        211.86202914901003
+      ],
+      "bounds_wgs84": [
+        -73.99739514710676,
+        40.75672300875996,
+        -73.98816527134653,
+        40.76374143914023
+      ]
+    },
+    {
+      "file": "20170504_987215.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_987215.copc.laz",
+      "bytes": 85521530,
+      "sha256": "456343b5b2371133dc7b01752f87fbb69b5cf38e9c0d435cf2330372ab86534a",
+      "point_count": 12676823,
+      "classification_counts": {
+        "1": 10826490,
+        "2": 1848556,
+        "76": 1775,
+        "9": 2
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        585392.1430653523,
+        4512252.544343829,
+        2.5749471539155877
+      ],
+      "bounds_native_max": [
+        586162.4498039082,
+        4513022.881116113,
+        295.0334108502594
+      ],
+      "bounds_wgs84": [
+        -73.98837126283327,
+        40.756721801175686,
+        -73.97914076256552,
+        40.76374073035569
+      ]
+    },
+    {
+      "file": "20170504_990215.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_990215.copc.laz",
+      "bytes": 89945185,
+      "sha256": "ed6bc712024f5f8d6ec05da1f3315f09e6703ecf248c0bcee4e619a5d4694389",
+      "point_count": 13098425,
+      "classification_counts": {
+        "1": 11179941,
+        "2": 1917008,
+        "9": 11,
+        "76": 1465
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586153.8472014731,
+        4512261.226672328,
+        6.490612669007035
+      ],
+      "bounds_native_max": [
+        586924.1709943778,
+        4513031.583618841,
+        443.6093910705427
+      ],
+      "bounds_wgs84": [
+        -73.9793476220649,
+        40.75671984450603,
+        -73.9701160044995,
+        40.76373965115959
+      ]
+    },
+    {
+      "file": "20170504_992215.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_992215.copc.laz",
+      "bytes": 95905709,
+      "sha256": "01f2ec0e0e0ad979c2d76535fd1fcb2d772c1d3af275890c068602fbdc29a16c",
+      "point_count": 14329023,
+      "classification_counts": {
+        "1": 12048325,
+        "2": 2039615,
+        "17": 239517,
+        "76": 1566
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586915.5797909169,
+        4512269.918176664,
+        0.5551088773874859
+      ],
+      "bounds_native_max": [
+        587685.902838948,
+        4513040.280621172,
+        298.0385442652045
+      ],
+      "bounds_wgs84": [
+        -73.97032365800362,
+        40.75671726368329,
+        -73.96109113628951,
+        40.76373781360209
+      ]
+    },
+    {
+      "file": "20170504_985217.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_985217.copc.laz",
+      "bytes": 98234252,
+      "sha256": "ea0e08a4a307f1398b0092d38d3c947ed91c94ab0a2fe966c68594ce518a61c4",
+      "point_count": 15809188,
+      "classification_counts": {
+        "1": 13264467,
+        "2": 2411297,
+        "9": 1784,
+        "10": 2796,
+        "17": 128844
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        584622.1287393166,
+        4513005.595625613,
+        -0.9984461747810549
+      ],
+      "bounds_native_max": [
+        585392.0840567846,
+        4513775.952114865,
+        189.39905012353978
+      ],
+      "bounds_wgs84": [
+        -73.99739025794668,
+        40.763585042580914,
+        -73.98816386688956,
+        40.77060342181276
+      ]
+    },
+    {
+      "file": "20170504_987217.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_987217.copc.laz",
+      "bytes": 91414224,
+      "sha256": "6c63e469a58f23059e07c692ac63c705bb9191bf9f1a2c22c98a18a845a09688",
+      "point_count": 13669927,
+      "classification_counts": {
+        "1": 11508078,
+        "2": 2152237,
+        "76": 3170,
+        "9": 8,
+        "17": 6434
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        585383.4391306065,
+        4513014.278512544,
+        9.406801086919081
+      ],
+      "bounds_native_max": [
+        586153.7985886971,
+        4513784.633870811,
+        363.81697380027293
+      ],
+      "bounds_wgs84": [
+        -73.98837033868556,
+        40.76358378610312,
+        -73.97913824704771,
+        40.77060289111551
+      ]
+    },
+    {
+      "file": "20170504_990217.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_990217.copc.laz",
+      "bytes": 115493788,
+      "sha256": "4e7ba95f133f6f9ade085d772a1bcba7274fc62386888692e116d749f7ffd7ad",
+      "point_count": 17032030,
+      "classification_counts": {
+        "1": 13985197,
+        "2": 2968352,
+        "9": 18903,
+        "17": 56632,
+        "76": 344,
+        "10": 2602
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586145.1517426403,
+        4513022.97186642,
+        7.929559781325921
+      ],
+      "bounds_native_max": [
+        586915.5011658173,
+        4513793.303765604,
+        331.94404055016287
+      ],
+      "bounds_wgs84": [
+        -73.97934566782892,
+        40.76358191934147,
+        -73.97011278551832,
+        40.77060150617723
+      ]
+    },
+    {
+      "file": "20170504_992217.copc.laz",
+      "url": "https://noaa-nos-coastal-lidar-pds.s3.amazonaws.com/laz/geoid18/9306/20170504_992217.copc.laz",
+      "bytes": 106804636,
+      "sha256": "881a80d3b9b57d339234f0ca99b54eb8679cadc42f8ca10c0f528d6a42f7d494",
+      "point_count": 15843070,
+      "classification_counts": {
+        "1": 13734690,
+        "2": 2104051,
+        "9": 24,
+        "76": 1697,
+        "17": 2608
+      },
+      "las_version": "1.4",
+      "crs": "COMPD_CS[\"NAD83(2011) / UTM zone 18N + NAVD88 height\",PROJCS[\"NAD83(2011) / UTM zone 18N\",GEOGCS[\"NAD83(2011)\",DATUM[\"NAD83_National_Spatial_Reference_System_2011\",SPHEROID[\"GRS 1980\",6378137,298.257222101],AUTHORITY[\"EPSG\",\"1116\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"6318\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"6347\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005],UNIT[\"metre\",1],AXIS[\"Gravity-related height\",UP],AUTHORITY[\"EPSG\",\"5703\"]]]",
+      "bounds_native_min": [
+        586906.883923088,
+        4513031.649617351,
+        8.601304854299638
+      ],
+      "bounds_native_max": [
+        587677.2157594018,
+        4513801.984258729,
+        270.1416401967418
+      ],
+      "bounds_wgs84": [
+        -73.97032078231892,
+        40.76357920495977,
+        -73.96108719551448,
+        40.77059950863624
+      ]
+    }
+  ],
+  "total_bytes": 1416527726,
+  "total_points": 212777493
+}

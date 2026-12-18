@@ -1,0 +1,9 @@
+name: agent-docs-sync
+# CLAUDE.md (Claude Code) and AGENTS.md (Codex) must be byte-identical.
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/sync_agent_docs.sh --check

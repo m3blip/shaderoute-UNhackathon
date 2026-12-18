@@ -1,0 +1,361 @@
+osm_id,name,lat,lng,has_shelter,shelter_has_shade_assumed,shelter_source
+320949338,Subway Station East,40.7574195,-73.9539143,false,false,osm
+1241864778,West Road & Road 5,40.7576643,-73.9548433,false,false,osm
+1241864782,Subway Station East,40.7586348,-73.9525915,true,true,osm
+1241864799,Subway Station West,40.759294,-73.9533405,false,false,osm
+1427285944,East 42nd Street & Lexington Avenue,40.7511635,-73.9756027,true,true,osm
+1427499826,Madison Avenue & East 40th Street,40.7517061,-73.9799881,false,false,osm
+1428427574,,40.7589051,-73.9771709,false,false,osm
+2790840198,Washington Deluxe,40.7524603,-73.9902344,false,false,osm
+3248816721,Central Park West & Columbus Circle,40.7687242,-73.9813027,false,false,osm
+3278932319,67th Street & Lexington Avenue,40.7673909,-73.9647658,false,false,osm
+3562587909,East 72nd Street & 1st Avenue,40.7680782,-73.9563829,true,true,osm
+3569402100,Tramway Plaza West,40.7575443,-73.954236,true,true,osm
+3573482138,2nd Avenue & East 50th Street,40.7547201,-73.9688056,true,true,osm
+3573482140,East 50th Street & 2nd Avenue,40.7549205,-73.9687485,false,false,osm
+3573482143,6th Avenue & West 50th Street,40.7597262,-73.9804053,true,true,osm
+3584216550,,40.7574475,-73.9694162,false,false,mocked
+3607161886,West 49th Street & 10th Avenue,40.7642751,-73.9925891,false,false,mocked
+3669198942,Central Park South & Columbus Circle,40.7675204,-73.9808515,false,false,osm
+3679357885,West 42nd Street & 12th Avenue,40.7618952,-74.0005612,false,false,osm
+3679359825,West 42nd Street & 12th Avenue,40.761599,-74.0004655,true,true,osm
+3679359855,West 42nd Street & 10th Avenue,40.7594203,-73.9952141,false,false,osm
+3679360498,West 42nd Street & 11th Avenue,40.760521,-73.99782,false,false,osm
+3679360604,West 42nd Street & 11th Avenue,40.7607966,-73.997994,false,false,mocked
+3679366525,West 42nd Street & 10th Avenue,40.7598985,-73.9957987,true,true,osm
+3679372025,West 42nd Street & 9th Avenue,40.7582057,-73.9922919,true,true,osm
+3679372930,West 42nd Street & 9th Avenue,40.758649,-73.9929562,true,true,mocked
+3679386558,West 42nd Street & 8th Avenue,40.7572698,-73.990117,false,false,osm
+3679387948,West 42nd Street & 8th Avenue,40.7575079,-73.9901662,true,true,osm
+3679391773,West 42nd Street & 7th Avenue,40.7563382,-73.98743,false,false,osm
+3679392380,West 42nd Street & 7th Avenue,40.7560687,-73.9872476,false,false,osm
+3679394774,West 42nd Street & Broadway,40.7557239,-73.9859674,false,false,mocked
+3679396691,West 42nd Street & Avenue of the Americas,40.7551819,-73.9847095,false,false,osm
+3679402057,West 42nd Street & 6th Avenue,40.7544931,-73.9835005,false,false,osm
+3679403747,East 42nd Street & 3rd Avenue,40.7505393,-73.9741266,true,true,mocked
+3679405817,East 42nd Street & Madison Avenue,40.7525367,-73.9788623,false,false,osm
+3679406934,West 42nd Street & 5th Avenue,40.7537816,-73.9814057,false,false,osm
+3679412804,West 42nd Street & 5th Avenue,40.753145,-73.9803044,false,false,osm
+3679423001,East 42nd Street & Madison Avenue,40.7530761,-73.979731,false,false,osm
+3679431796,East 24th Street & Park Avenue,40.7518035,-73.9771298,false,false,osm
+3679433462,East 42nd Street & Lexington Avenue,40.7514481,-73.9758459,false,false,osm
+3679435962,East 42nd Street & 1st Avenue,40.7483206,-73.969005,false,false,mocked
+3679437133,East 42nd Street & 3rd Avenue,40.7510961,-73.9749958,true,true,osm
+3679438201,East 42nd Street & 2nd Avenue,40.7500596,-73.9725777,true,true,osm
+3679438746,East 42nd Street & 1st Avenue,40.7492266,-73.9705233,true,true,osm
+3679439920,East 42nd Street & 2nd Avenue,40.7495923,-73.971858,true,true,osm
+3679455264,East 41st Street & 1st Avenue,40.7480665,-73.9699645,true,true,osm
+3720959930,12th Avenue & West 43rd Street,40.7627478,-73.9999027,false,false,mocked
+3720980431,12th Avenue & West 46th Street,40.7640944,-73.9990547,true,true,mocked
+3816014063,1st Avenue & East 44th Street,40.7499613,-73.9688608,true,true,osm
+3830973367,2nd Avenue & East 42nd Street,40.7495499,-73.9725684,true,true,osm
+4239973094,Madison Avenue & East 55th Street,40.7614958,-73.9728144,false,false,osm
+4769084858,West 32nd Street & Avenue of the Americas,40.7483167,-73.9883883,false,false,osm
+4769084860,West 31st Street & 6th Avenue,40.7477889,-73.9887531,false,false,mocked
+4770624018,West 37th Street & Broadway,40.7520936,-73.9871553,true,true,mocked
+4770628021,West 34th Street & Broadway,40.7495962,-73.9874539,true,true,osm
+4770628022,West 34th Street & Broadway,40.7500825,-73.9882306,false,false,osm
+4782363327,12th Avenue & West 46th Street,40.7643549,-73.9982589,false,false,osm
+4782363330,West 50th Street & 7th Avenue,40.7611251,-73.983492,true,true,osm
+4782363333,7th Avenue & West 50th Street,40.7608458,-73.9836019,false,false,mocked
+4782363336,West 49th Street & 7th Avenue,40.7606629,-73.9840036,false,false,mocked
+4782404422,West 50th Street & 8th Avenue,40.7621025,-73.9858648,false,false,osm
+4782404424,West 50th Street & 9th Avenue,40.7635571,-73.9892551,true,true,mocked
+4782404426,West 50th Street & 10th Avenue,40.7645545,-73.9916141,false,false,osm
+4782404428,West 50th Street & 11th Avenue,40.7659502,-73.9949293,true,true,osm
+4782404431,West 50th Street & 12th Avenue,40.7665586,-73.9964072,false,false,mocked
+4782404433,12th Avenue & West 48th Street,40.7656291,-73.9973643,false,false,osm
+4782442656,East 49th Street & 1st Avenue,40.7534331,-73.9669226,true,true,osm
+4782442660,East 50th Street & 3rd Avenue,40.7556022,-73.9703884,false,false,mocked
+4782442662,East 50th Street & Lexington Avenue,40.7563245,-73.9721063,false,false,mocked
+4782442664,East 50th Street & Madison Avenue,40.7576472,-73.9752284,false,false,osm
+4782442666,East 50th Street & 5th Avenue,40.7583644,-73.9769323,false,false,osm
+4782442667,West 50th Street & Avenue of the Americas,40.7596938,-73.9800728,true,true,mocked
+4782506030,West 49th Street & Avenue of the Americas,40.7595161,-73.9813267,false,false,osm
+4782506032,East 49th Street & 5th Avenue,40.7581137,-73.9780129,false,false,mocked
+4782506034,East 49th Street & Madison Avenue,40.7573966,-73.9762614,true,true,mocked
+4782506036,East 49th Street & Lexington Avenue,40.7560617,-73.9730937,false,false,mocked
+4782506038,East 49th Street & 3rd Avenue,40.7554014,-73.9714964,true,true,osm
+4782506041,East 49th Street & 2nd Avenue,40.7544556,-73.9693192,true,true,mocked
+4782543123,West 49th Street & 12th Avenue,40.7659754,-73.9966616,false,false,mocked
+4782543126,West 49th Street & 11th Avenue,40.7655041,-73.9954976,false,false,osm
+4782543128,West 49th Street & 9th Avenue,40.7628327,-73.9891769,false,false,osm
+4782543131,West 49th Street & 8th Avenue,40.7618982,-73.9869587,false,false,osm
+4784141034,7th Avenue & West 55th Street,40.7639267,-73.9813518,false,false,mocked
+4784141036,7th Avenue & West 54th Street,40.7637551,-73.9814725,false,false,mocked
+4784141038,7th Avenue & West 53rd Street,40.762787,-73.9822007,false,false,osm
+4784141041,7th Avenue & West 53rd Street,40.7625036,-73.9823925,false,false,osm
+4794775921,7th Avenue & West 58th Street,40.7660313,-73.9797854,true,true,osm
+4794775933,West 57th Street & 7th Avenue,40.7655672,-73.980384,false,false,osm
+4794775934,West 57th Street & 7th Avenue,40.7657957,-73.9804068,true,true,osm
+4794775936,7th Avenue & West 57th Street,40.7652046,-73.9804255,false,false,osm
+4794775938,7th Avenue & West 56th Street,40.7650024,-73.9805664,false,false,osm
+4796245034,Central Park South & Avenue of the Americas,40.7656649,-73.9764865,false,false,osm
+4796245035,Central Park South & 6th Avenue,40.7663684,-73.9775683,false,false,osm
+4796245037,Central Park South & 6th Avenue,40.7660004,-73.976709,false,false,osm
+4796291636,East 60th Street & Lexington Avenue,40.7628457,-73.9675366,false,false,mocked
+4796291638,East 60th Street & Park Avenue,40.7637271,-73.9696199,false,false,mocked
+4796291641,Madison Avenue & East 60th Street,40.764041,-73.9709389,false,false,mocked
+4796291643,Madison Avenue & East 59th Street,40.7636976,-73.9712017,false,false,mocked
+4796291644,East 60th Street & Madison Avenue,40.7643965,-73.9712031,false,false,osm
+4798293324,York Avenue & East 60th Street,40.7595415,-73.958935,false,false,osm
+4798293325,East 60th Street & York Avenue,40.7593145,-73.9594661,true,true,mocked
+4798293327,East 60th Street & 2nd Avenue,40.7611673,-73.9635789,false,false,osm
+4798293328,2nd Avenue & East 61st Street,40.7615594,-73.9638207,true,true,osm
+4798293330,East 60th Street & 2nd Avenue,40.7614751,-73.9642686,false,false,osm
+4798293333,3rd Avenue & East 60th Street,40.7625376,-73.965721,false,false,osm
+4798293335,3rd Avenue & East 61st Street,40.7626504,-73.9656379,false,false,osm
+4960503201,West 32nd Street & 7th Avenue,40.7494061,-73.9909692,false,false,osm
+4960503207,Madison Avenue & East 34th Street,40.7482895,-73.982476,false,false,mocked
+4960516266,Madison Avenue & East 37th Street,40.7501549,-73.9811241,false,false,osm
+4960516268,Madison Avenue & East 41st Street,40.7520048,-73.9797861,false,false,osm
+4960516270,Madison Avenue & East 42nd Street,40.7533483,-73.9787766,false,false,osm
+4960516272,Madison Avenue & East 45th Street,40.755034,-73.9775488,false,false,osm
+4960516274,Madison Avenue & East 50th Street,40.7576574,-73.9755934,true,true,osm
+4960516276,Madison Avenue & East 52nd Street,40.7595865,-73.9742013,true,true,mocked
+4960527242,Madison Avenue & East 57th Street,40.7628228,-73.9718544,false,false,osm
+4960527244,East 59th Street & Madison Avenue,40.7634008,-73.9711275,false,false,osm
+4960527246,East 59th Street & Park Avenue,40.7626969,-73.9694418,false,false,osm
+4960527248,East 59th Street & Lexington Avenue,40.7620279,-73.9678707,false,false,osm
+4960527250,East 59th Street & 3rd Avenue,40.7613601,-73.9662513,false,false,osm
+4960532292,East 59th Street & 2nd Avenue,40.7606619,-73.9646044,false,false,osm
+5048505021,East 34th Street & Park Avenue,40.7473336,-73.9817292,true,true,osm
+5087639556,8th Avenue & West 31st Street,40.7501354,-73.9948181,false,false,osm
+5087639629,8th Avenue & West 28th Street,40.7486111,-73.9959347,false,false,osm
+5087643920,8th Avenue & West 37th Street,40.7539428,-73.9920487,false,false,osm
+5087643921,8th Avenue & West 39th Street,40.7551893,-73.9911301,false,false,osm
+5090749088,Lexington Avenue & East 68th Street,40.7675906,-73.9643741,false,false,osm
+5090749623,Lexington Avenue & East 70th Street,40.7688023,-73.9634961,false,false,osm
+5090750554,Lexington Avenue & East 67th Street,40.7670375,-73.9647782,false,false,osm
+5090751977,Lexington Avenue & East 48th Street,40.7555236,-73.973195,false,false,osm
+5090752342,Lexington Avenue & East 64th Street,40.7651218,-73.9661968,false,false,osm
+5090752460,Lexington Avenue & East 61st Street,40.7638261,-73.9671294,false,false,osm
+5090752486,Lexington Avenue & East 56th Street,40.7600037,-73.9699219,false,false,osm
+5090752487,Lexington Avenue & East 52nd Street,40.7579107,-73.9714608,false,false,osm
+5090752552,Lexington Avenue & East 45th Street,40.7530812,-73.9749738,false,false,osm
+5090752713,Lexington Avenue & East 47th Street,40.7544253,-73.974007,false,false,osm
+5090753506,Lexington Avenue & East 41st Street,40.7509213,-73.9765513,false,false,osm
+5090753507,Lexington Avenue & East 39th Street,40.749811,-73.9773744,false,false,osm
+5090753635,Lexington Avenue & East 42nd Street,40.7511506,-73.9763815,false,false,osm
+5090757253,Lexington Avenue & East 37th Street,40.7481154,-73.9786033,true,true,mocked
+5097795798,2nd Avenue & East 54th Street,40.757232,-73.9669743,true,true,osm
+5097799951,2nd Avenue & East 46th Street,40.7525433,-73.9703935,true,true,osm
+5097804105,2nd Avenue & East 39th Street,40.7476157,-73.9739813,true,true,osm
+5160028812,1st Avenue & East 55th Street,40.7573043,-73.963495,true,true,osm
+5160028820,1st Avenue & East 57th Street,40.7587719,-73.9624146,true,true,osm
+5167132249,6th Avenue & West 31st Street,40.7477065,-73.9891777,false,false,osm
+5167132252,6th Avenue & West 34th Street,40.7500341,-73.9874914,true,true,osm
+5167134219,6th Avenue & West 47th Street,40.7584288,-73.9814041,false,false,osm
+5167135149,6th Avenue & West 40th Street,40.7538874,-73.9846655,false,false,osm
+5167135666,6th Avenue & West 37th Street,40.752176,-73.9859119,false,false,osm
+5167135731,6th Avenue & West 45th Street,40.7571283,-73.9823384,true,true,osm
+5167135865,Central Park South & Columbus Circle,40.7678666,-73.9811133,false,false,osm
+5167137137,6th Avenue & West 54th Street,40.7626481,-73.9783064,false,false,osm
+5167137422,6th Avenue & West 42nd Street,40.7551645,-73.9837618,false,false,osm
+5167137542,6th Avenue & West 57th Street,40.764683,-73.9768215,true,true,mocked
+5167137546,6th Avenue & West 51st Street,40.7608111,-73.979634,false,false,osm
+5167137551,6th Avenue & West 38th Street,40.7528042,-73.985493,false,false,osm
+5167137838,6th Avenue & West 44th Street,40.7559598,-73.9832251,false,false,osm
+5167141648,6th Avenue & West 42nd Street,40.7546299,-73.9841439,false,false,osm
+5167142430,6th Avenue & West 42nd Street,40.7545084,-73.9842073,false,false,osm
+5190567766,5th Avenue & West 41st Street,40.7524233,-73.9818049,true,true,osm
+5224936886,9th Avenue & West 44th Street,40.7598452,-73.9917271,false,false,osm
+5265703841,5th Avenue & West 39th Street,40.751738,-73.9823019,true,true,osm
+5265703881,8th Avenue & West 40th Street,40.756069,-73.9905331,false,false,osm
+5265704007,5th Avenue & East 39th Street,40.7519038,-73.9821794,true,true,osm
+5265741650,1st Avenue & Mitchell Place,40.7535959,-73.966196,true,true,osm
+5265742043,1st Avenue & East 52nd Street,40.7553355,-73.9649355,false,false,osm
+5265744967,West 34th Street & 8th Avenue,40.7519,-73.9928849,true,true,osm
+5265744968,8th Avenue & West 34th Street,40.7524093,-73.993163,false,false,osm
+5265756109,5th Avenue & West 33rd Street,40.7475426,-73.9853563,true,true,osm
+5265758473,East 34th Street & 5th Avenue,40.748424,-73.984286,false,false,osm
+5266889682,East 72nd Street & 2nd Avenue,40.7687869,-73.9586554,true,true,osm
+5266894041,2nd Avenue & East 72nd Street,40.768545,-73.9587072,true,true,osm
+5266895101,1st Avenue & East 72nd Street,40.7680976,-73.9556279,true,true,osm
+5266895339,1st Avenue & East 70th Street,40.7666698,-73.9566058,true,true,osm
+5281926120,East 57th Street & 2nd Avenue,40.7595525,-73.9656091,false,false,osm
+5281943355,East 57th Street & 2nd Avenue,40.7590386,-73.9649165,false,false,osm
+5309510512,1st Avenue & East 64th Street,40.762535,-73.9597004,true,true,osm
+5309510515,1st Avenue & East 67th Street,40.7649913,-73.957877,true,true,osm
+5309510829,East 72nd Street & 1st Avenue,40.7675012,-73.9556053,true,true,osm
+5309510947,East 68th Street & 1st Avenue,40.7650171,-73.9575242,false,false,osm
+5309532545,2nd Avenue & East 70th Street,40.7673389,-73.9595791,false,false,osm
+5309536556,2nd Avenue & East 57th Street,40.7590108,-73.965693,true,true,osm
+5309539249,2nd Avenue & East 64th Street,40.7636169,-73.9622986,true,true,osm
+5309539308,East 67th Street & 2nd Avenue,40.765828,-73.9610173,false,false,osm
+5309539522,2nd Avenue & East 68th Street,40.7659025,-73.9606375,true,true,osm
+5309540012,East 68th Street & 2nd Avenue,40.7662541,-73.9604975,false,false,osm
+5341456177,8th Avenue & West 43rd Street,40.7582123,-73.9890026,false,false,osm
+5341456858,8th Avenue & West 45th Street,40.7593369,-73.988144,false,false,osm
+5341457477,West 41st Street & 8th Avenue,40.7564881,-73.9899255,false,false,osm
+5344189069,9th Avenue & West 57th Street,40.7681086,-73.9857422,false,false,osm
+5356834379,West 57th Street & 6th Avenue,40.7645855,-73.9775745,false,false,osm
+5395479121,NYC Airporter,40.7575715,-73.9905925,true,true,osm
+5395639258,East 65th Street & 5th Avenue,40.7677734,-73.9698158,false,false,osm
+5395640968,6th Avenue & West 31st Street,40.7480505,-73.9889338,false,false,osm
+5415643215,1st Avenue & East 39th Street,40.74714,-73.9709837,false,false,osm
+5432408008,Vernon Boulevard & 46th Avenue,40.7470318,-73.9525678,false,false,osm
+5432408009,Vernon Boulevard & 44th Drive,40.7488197,-73.9523116,true,true,osm
+5432408643,Vernon Boulevard & 44th Drive,40.7492924,-73.952113,true,true,osm
+5432408974,Vernon Boulevard & 44th Avenue,40.750844,-73.952156,false,false,osm
+5432409136,Vernon Boulevard & 43rd Road,40.7522579,-73.9511678,false,false,osm
+5432409344,Vernon Boulevard & 43rd Road,40.7522864,-73.9509224,false,false,osm
+5432429132,9th Avenue & West 35th Street,40.7542047,-73.9958638,false,false,osm
+5487049924,502 Main Street (Youth Center),40.7609579,-73.9506391,false,false,osm
+5530481028,East 55th Street & 1st Avenue,40.7569785,-73.9635937,false,false,osm
+5530483134,East 42nd Street & Park Avenue,40.7520788,-73.9773372,false,false,osm
+5541357233,East 68th Street & Lexington Avenue,40.7676442,-73.9637501,false,false,osm
+5726242918,11th Avenue & West 44th Street,40.7619579,-73.9976643,false,false,osm
+5759451736,9th Avenue & West 25th Street,40.7475615,-74.0006876,false,false,osm
+5759455284,10th Avenue & West 49th Street,40.7642378,-73.9919811,true,true,osm
+5759455470,9th Avenue & West 42nd Street,40.7586629,-73.9926176,false,false,osm
+5759456568,10th Avenue & West 45th Street,40.7617021,-73.9938641,true,true,osm
+5759458558,10th Avenue & West 47th Street,40.7629895,-73.9929199,true,true,osm
+5759460221,10th Avenue & West 53rd Street,40.7663906,-73.9903879,true,true,osm
+5759460794,10th Avenue & West 55th Street,40.7679784,-73.9892507,true,true,osm
+5759462019,9th Avenue & West 55th Street,40.7664013,-73.9869332,true,true,osm
+5759467732,8th Avenue & West 52nd Street,40.7636869,-73.9849591,true,true,osm
+5763540676,East 57th Street & 1st Avenue,40.7580527,-73.962602,false,false,osm
+5763541385,East 57th Street & 1st Avenue,40.7585178,-73.9632318,false,false,osm
+5889477805,West 34th Street & 5th Avenue,40.7488896,-73.9854014,false,false,osm
+6128549131,1st Avenue & East 42nd Street,40.7492788,-73.9693199,true,true,osm
+6201489154,6th Avenue & West 55th Street,40.7628942,-73.9781059,true,true,osm
+6217759347,East 67th Street & 1st Avenue,40.7648055,-73.9586448,false,false,osm
+6217759923,East 67th Street & 3rd Avenue,40.7665213,-73.9627389,false,false,osm
+6217804944,East 68th Street & York Avenue,40.7643322,-73.9558608,false,false,osm
+6217804945,East 67th Street & York Avenue,40.7639147,-73.9565182,false,false,osm
+6217804947,East 68th Street & 3rd Avenue,40.7669592,-73.9620965,false,false,osm
+6217804948,East 68th Street & Madison Avenue,40.7685718,-73.9675691,false,false,osm
+6217804949,Madison Avenue & East 65th Street,40.7675035,-73.9684639,false,false,osm
+6217804950,Madison Avenue & East 67th Street,40.7687649,-73.9675175,false,false,osm
+6233533378,West 57th Street & 9th Avenue,40.7676758,-73.9854089,true,true,osm
+6233541404,West 57th Street & 9th Avenue,40.7681404,-73.986007,true,true,osm
+6233999152,West 49th Street & 9th Avenue,40.7630378,-73.9896819,false,false,osm
+6243457266,3rd Avenue & East 67th Street,40.7667742,-73.9626186,false,false,osm
+6243457848,3rd Avenue & East 68th Street,40.7670467,-73.962422,false,false,osm
+6288553042,9th Avenue & West 46th Street,40.7607529,-73.9910617,false,false,osm
+6424127159,5th Avenue & East 65th Street,40.7681872,-73.9703294,false,false,osm
+6424128837,5th Avenue & East 63rd Street,40.7668857,-73.9712704,false,false,osm
+6424134958,5th Avenue & East 59th Street,40.7645015,-73.9729838,false,false,osm
+6424135752,5th Avenue & East 58th Street,40.7634183,-73.9737865,true,true,osm
+6424142320,5th Avenue & 46th Street,40.7561915,-73.9790726,false,false,osm
+6424142836,5th Avenue & East 55th Street,40.7614789,-73.9752009,true,true,osm
+6424147775,5th Avenue & 44th Street,40.7549261,-73.9799715,false,false,osm
+6424148795,West 37th Street & 5th Avenue,40.7504942,-73.9834634,false,false,osm
+6634480673,West 34th Street & 9th Avenue,40.7533523,-73.9959752,true,true,osm
+6634480674,West 34th Street & 9th Avenue,40.7531461,-73.995911,true,true,osm
+6634480676,West 34th Street & Dyer Avenue,40.7542201,-73.9980054,false,false,osm
+6634480677,10th Avenue & West 34th Street,40.7543756,-73.9991382,false,false,osm
+6636032329,West 34th Street & Hudson Boulevard East,40.755441,-74.0009927,false,false,osm
+6680686989,3rd Avenue & East 57th Street,40.7600741,-73.9676158,true,true,osm
+6680695922,9th Avenue & West 34th Street,40.753202,-73.9966102,true,true,osm
+6796091086,West 41st Street & 8th Avenue,40.7564606,-73.9903059,false,false,osm
+6867960885,FlixBus NYC 300 W 31st St.,40.750293,-73.9950868,false,false,osm
+6920873876,5th Avenue & West 52nd Street,40.7599257,-73.9763354,false,false,osm
+6920898090,5th Avenue & West 44th Street,40.7545744,-73.9802358,true,true,osm
+7123476603,Madison Avenue & East 66th Street,40.7678429,-73.9681931,false,false,osm
+7593868772,10th Avenue & West 57th Street,40.7689277,-73.9885637,true,true,osm
+7655518053,5th Avenue & West 45th Street,40.7555664,-73.9795075,true,true,osm
+7655518055,5th Avenue & West 46th Street,40.7558938,-73.9792645,true,true,osm
+7758176114,,40.7558653,-73.9826407,false,false,osm
+7902264797,Port Authority Drop Off,40.756707,-73.9920733,false,false,mocked
+7946184227,2nd Avenue & East 66th Street,40.7647201,-73.9615046,false,false,osm
+7964262535,Southpoint Park (South Loop Road & West Loop Road),40.7534089,-73.9583938,false,false,osm
+7964276905,Cornell Tech (East Loop Road),40.7544531,-73.9557927,false,false,osm
+8378739344,11th Avenue & West 29th Street,40.7525044,-74.0045401,false,false,osm
+8378777746,10th Avenue & West 23rd Street,40.7479035,-74.0038366,true,true,osm
+8378777747,West 24th Street & 11th Avenue,40.7499821,-74.0073724,false,false,osm
+8378777750,11th Avenue & West 23rd Street,40.7486064,-74.0073507,false,false,osm
+8378777751,West 23rd Street & 10th Avenue,40.7479698,-74.0045386,false,false,osm
+8378777752,West 24th Street & 11th Avenue,40.7497837,-74.0073527,false,false,osm
+8378777755,West 23rd Street & 11th Avenue,40.7488475,-74.0066737,true,true,mocked
+8378777756,West 23rd Street & 10th Avenue,40.7474426,-74.0038147,false,false,osm
+8378777759,West 23rd Street & 11th Avenue,40.7482904,-74.0058532,false,false,mocked
+8378777761,12th Avenue & West 23rd Street,40.7488207,-74.008159,true,true,osm
+8385835829,34th Street & 8th Avenue,40.7521394,-73.9931112,false,false,osm
+8385835830,West 34th Street & 10th Avenue,40.7542573,-73.9985956,false,false,osm
+8402249045,West 57th Street & Broadway,40.7660262,-73.9814803,true,true,osm
+8402249046,West 57th Street & Broadway,40.7665524,-73.9821951,true,true,osm
+8402249047,Broadway & West 57th Street,40.7665793,-73.981947,true,true,osm
+8402473533,9th Avenue & West 50th Street,40.7633367,-73.9892294,true,true,osm
+8441992774,350 West 43rd Street,40.7587797,-73.9911944,false,false,osm
+8475971454,7th Avenue & West 39th Street,40.7539124,-73.988651,true,true,osm
+8513575878,11th Avenue & West 44th Street,40.7622637,-73.9973864,false,false,osm
+8513575882,12th Avenue & Hudson River Greenway,40.7625,-74.0012366,false,false,mocked
+8551281292,East 57th Street & Lexington Avenue,40.7606547,-73.9687611,true,true,osm
+8551281293,East 57th Street & Lexington Avenue,40.7607744,-73.9685017,false,false,osm
+8551281298,East 57th Street & Lexington Avenue,40.760936,-73.9688717,false,false,osm
+8551326222,Lexington Avenue & East 56th Street,40.7603874,-73.9696573,false,false,osm
+8551468880,Lexington Avenue & East 53rd Street,40.7581248,-73.971309,false,false,osm
+8551468882,Lexington Avenue & East 50th Street,40.7566586,-73.9723686,false,false,osm
+8551468888,Lexington Avenue & East 46th Street,40.7541385,-73.974213,false,false,osm
+8553704339,East 57th Street & 3rd Avenue,40.7605291,-73.9679134,true,true,osm
+8567060232,34th Street & 7th Avenue,40.7510761,-73.9909512,false,false,osm
+8567060239,34th Street & 7th Avenue,40.7512709,-73.9909815,false,false,osm
+8614943075,,40.7489325,-73.9922832,true,true,osm
+8614943092,,40.7470795,-73.9936413,true,true,osm
+8636266828,,40.7677749,-73.9824251,false,false,osm
+8832001327,York Avenue & East 72nd Street,40.767087,-73.9534366,true,true,osm
+8832001329,York Avenue & East 69th Street,40.7651203,-73.955159,true,true,osm
+8832001331,York Avenue & East 66th Street,40.7632351,-73.9562318,true,true,osm
+8832001339,York Avenue & East 74th Street,40.7683355,-73.9525229,true,true,osm
+8832001340,East 72nd Street & York Avenue,40.76687,-73.9540253,true,true,osm
+8832001341,York Avenue & East 69th Street,40.7647907,-73.9550743,true,true,osm
+8832001343,York Avenue & East 64th Street,40.7615799,-73.957454,true,true,osm
+8832001354,York Avenue & East 74th Street,40.7679953,-73.9530703,true,true,osm
+8832001356,York Avenue & East 72nd Street,40.7666706,-73.9540418,true,true,osm
+8832001358,York Avenue & East 67th Street,40.7634336,-73.956398,true,true,osm
+8832001360,York Avenue & East 64th Street,40.7615869,-73.9577393,true,true,osm
+8996587946,5th Avenue & 32nd Street,40.7473038,-73.9855344,false,false,osm
+8996643792,West 32nd Street & Broadway,40.7480635,-73.9877811,false,false,osm
+9015418875,,40.7472803,-73.9832001,true,true,osm
+9036340941,12th Avenue & West 27th Street,40.7522195,-74.007532,true,true,mocked
+9201440699,Port Authority Pick Up,40.7564808,-73.9908097,true,true,mocked
+9737988784,3rd Avenue & East 51st Street,40.7562863,-73.970266,false,false,osm
+9737988789,3rd Avenue & East 50th Street,40.7556559,-73.9707101,false,false,osm
+9915145340,Ferry Landing,40.757077,-73.9531946,false,false,osm
+9915145341,Sportspark (East Entrance),40.7560161,-73.9539341,false,false,osm
+9915145342,Cornell Tech (West Loop Road & North Loop Road),40.7564529,-73.955855,false,false,osm
+9915145343,Sportspark (West Entrance),40.7569968,-73.9553922,false,false,osm
+9960054858,East 57th Street & Madison Avenue,40.7627062,-73.9731172,false,false,osm
+10366535475,11th Avenue & West 54th Street,40.768547,-73.9927882,false,false,osm
+11043134786,East 57th Street & 3rd Avenue,40.7599783,-73.9671332,true,true,mocked
+11043134792,Madison Avenue & East 54th Street,40.7606086,-73.9734504,false,false,osm
+11043134794,Madison Avenue & East 49th Street,40.7570877,-73.9760415,false,false,mocked
+11043134801,5th Avenue & West 42nd Street,40.7531887,-73.9812469,true,true,osm
+11043134804,5th Avenue & West 56th Street,40.7619378,-73.9748646,false,false,osm
+11043182106,East 57th Street & Park Avenue,40.7618332,-73.9709969,false,false,osm
+11043182108,East 57th Street & Lexington Avenue,40.7611871,-73.9694399,true,true,osm
+11043182111,3rd Avenue & East 55th Street,40.7591651,-73.9681408,true,true,osm
+11043182113,3rd Avenue & East 47th Street,40.7542273,-73.971777,true,true,osm
+11043182115,3rd Avenue & East 42nd Street,40.7511199,-73.973999,false,false,osm
+11043182117,East 37th Street & 3rd Avenue,40.7475824,-73.976431,true,true,mocked
+11043321017,Madison Avenue & East 54th Street,40.7605614,-73.9734773,false,false,osm
+11043321019,Madison Avenue & East 48th Street,40.7568587,-73.976205,false,false,mocked
+11043321021,Madison Avenue & East 40th Street,40.7513605,-73.9802116,false,false,mocked
+11141800822,The Jet,40.7550736,-74.002227,false,false,osm
+11141801452,West 34th Street & 11th Avenue,40.7554667,-74.0013993,false,false,osm
+11509763405,Madison Avenue & East 45th Street,40.7544938,-73.977935,false,false,osm
+11509763406,Madison Avenue & East 44th Street,40.7542348,-73.9781315,false,false,osm
+11509763434,Madison Avenue & East 46th Street,40.7552223,-73.9774107,false,false,osm
+11509890713,10th Avenue & West 30th Street,40.752516,-74.0005106,false,false,osm
+11511543668,12th Avenue & West 33rd Street,40.7566103,-74.004943,false,false,osm
+11511554777,West 34th Street & 12th Avenue,40.7564801,-74.0038508,false,false,mocked
+11511554790,11th Avenue & West 34th Street,40.7555054,-74.0023491,false,false,osm
+11513000308,7th Avenue & West 34th Street,40.7506352,-73.99102,false,false,osm
+11769062296,Madison Avenue & East 47th Street,40.7563625,-73.9765171,false,false,mocked
+11769062297,Madison Avenue & East 47th Street,40.756204,-73.9766311,false,false,mocked
+11769062298,East 57th Street & Madison Avenue,40.7620239,-73.9720304,true,true,osm
+11769062299,East 46th Street & Lexington Avenue,40.7538525,-73.974415,false,false,mocked
+12123285665,E 40th St & 3rd Av,40.7494939,-73.9756931,true,true,osm
+12123285666,Lexington Av & E 60th St,40.7626599,-73.9679665,false,false,osm
+12123285667,Lexington Av & E 69th St,40.7683301,-73.9638694,false,false,osm
+12123285669,3rd Avenue & East 39th Street,40.7491007,-73.9754649,true,true,mocked
+12123285671,East 41st Street & Lexington Avenue,40.7504604,-73.9760006,false,false,osm
+13207929599,West 57th Street & 10th Avenue,40.7688183,-73.9880809,true,true,osm
+13250576377,7th Avenue & West 57th Street,40.7657249,-73.9800072,false,false,mocked
+13706163322,East 57th Street & 2nd Avenue,40.7596375,-73.9658102,true,true,mocked
+13706172218,5th Avenue & West 54th Street,40.7612216,-73.9753903,true,true,osm
+13706267974,5th Avenue & West 48th Street,40.7574478,-73.9781396,true,true,osm
+13707001849,Madison Avenue & East 54th Street,40.7600458,-73.9738736,true,true,mocked
+13707001851,Madison Avenue & East 35th Street,40.7482394,-73.982521,false,false,mocked

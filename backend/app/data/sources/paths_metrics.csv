@@ -1,0 +1,6 @@
+path_id,shaded_area,no_of_trees,no_of_waterpoints,no_of_cooling_centers,bus_stop_shades,avg_temp,avg_aqi,humidity
+direct_default,11314,27,6,3,5,86.4,88.5,56.0
+via_8th_ave_north,14235,4,4,0,3,86.4,88.5,56.0
+via_bryant_park,5922,12,7,4,4,86.4,88.5,56.0
+via_madison_ave,13442,28,7,3,7,86.4,88.5,56.0
+via_broadway_diagonal,7323,4,6,2,3,86.4,88.5,56.0

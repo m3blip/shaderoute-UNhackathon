@@ -1,0 +1,243 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ShadeRoute design system: warm, sunlit, protective. */
+@theme inline {
+  --font-display: "Nunito", sans-serif;
+  --font-sans: "Nunito", sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--happy);
+  --color-primary-foreground: var(--cream);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--sun);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--coral-deep);
+  --color-destructive-foreground: var(--cream);
+  --color-border: var(--border);
+  --color-input: var(--border);
+  --color-ring: var(--happy);
+  --color-chart-1: var(--happy);
+  --color-chart-2: var(--sun);
+  --color-chart-3: var(--coral);
+  --color-chart-4: var(--sky);
+  --color-chart-5: var(--happy-deep);
+  --color-sidebar: var(--card);
+  --color-sidebar-foreground: var(--foreground);
+  --color-sidebar-primary: var(--happy);
+  --color-sidebar-primary-foreground: var(--cream);
+  --color-sidebar-accent: var(--muted);
+  --color-sidebar-accent-foreground: var(--foreground);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--happy);
+
+  --color-ink: var(--ink);
+  --color-cream: var(--cream);
+  --color-frame: var(--frame);
+  --color-happy: var(--happy);
+  --color-happy-deep: var(--happy-deep);
+  --color-sun: var(--sun);
+  --color-coral: var(--coral);
+  --color-coral-deep: var(--coral-deep);
+  --color-sky: var(--sky);
+  --color-sky-deep: var(--sky-deep);
+
+  --shadow-soft: 0 10px 26px -14px oklch(0.28 0.06 150 / 35%);
+  --shadow-lift: 0 -14px 44px -18px oklch(0.28 0.06 150 / 38%);
+}
+
+:root {
+  --radius: 0.9rem;
+  --ink: oklch(0.26 0.045 155);
+  --cream: oklch(0.985 0.018 92);
+  --frame: oklch(0.93 0.035 120);
+  --happy: oklch(0.61 0.16 150);
+  --happy-deep: oklch(0.44 0.13 152);
+  --sun: oklch(0.87 0.16 92);
+  --coral: oklch(0.73 0.15 32);
+  --coral-deep: oklch(0.55 0.16 30);
+  --sky: oklch(0.72 0.11 232);
+  --sky-deep: oklch(0.48 0.11 238);
+  --slate-line: oklch(0.62 0.03 240);
+
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card: oklch(1 0.008 92);
+  --muted: oklch(0.94 0.024 100);
+  --muted-foreground: oklch(0.52 0.03 155);
+  --border: oklch(0.88 0.03 110);
+}
+
+.dark {
+  --ink: oklch(0.96 0.015 100);
+  --cream: oklch(0.22 0.03 155);
+  --frame: oklch(0.16 0.025 155);
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --card: oklch(0.27 0.035 155);
+  --muted: oklch(0.3 0.035 155);
+  --muted-foreground: oklch(0.75 0.03 120);
+  --border: oklch(0.36 0.035 150);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html,
+  body {
+    margin: 0;
+    background: var(--frame);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Phone frame on desktop */
+.phone-frame {
+  box-shadow:
+    0 40px 90px -30px oklch(0.3 0.05 150 / 45%),
+    0 0 0 1px oklch(0.3 0.05 150 / 12%);
+}
+
+/* Leaflet */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background: var(--muted);
+  font: inherit;
+  z-index: 0;
+}
+.leaflet-control-attribution {
+  border-radius: 8px 0 0 0;
+  background: color-mix(in oklab, var(--cream) 85%, transparent);
+  font-size: 9px;
+}
+.leaflet-control-attribution a {
+  color: var(--happy-deep);
+}
+.route-line {
+  filter: drop-shadow(0 2px 6px oklch(0.3 0.05 150 / 35%));
+  cursor: pointer;
+}
+.route-line.is-selected {
+  animation: route-pulse 2.8s ease-in-out infinite;
+}
+@keyframes route-pulse {
+  50% {
+    opacity: 0.78;
+  }
+}
+
+/* Emoji markers */
+.shade-marker-wrap {
+  background: none;
+  border: none;
+}
+.shade-marker {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid var(--cream);
+  background: var(--card);
+  font-size: 17px;
+  box-shadow: 0 6px 14px -6px oklch(0.3 0.05 150 / 55%);
+  animation: marker-pop 0.4s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.shade-marker.tone-cool {
+  background: color-mix(in oklab, var(--happy) 22%, var(--card));
+}
+.shade-marker.tone-water {
+  background: color-mix(in oklab, var(--sky) 25%, var(--card));
+}
+.shade-marker.tone-sun {
+  background: color-mix(in oklab, var(--sun) 40%, var(--card));
+}
+.shade-marker.tone-warm {
+  background: color-mix(in oklab, var(--coral) 28%, var(--card));
+}
+.shade-marker.is-active {
+  transform: scale(1.22);
+  box-shadow: 0 0 0 5px color-mix(in oklab, var(--happy) 35%, transparent);
+}
+@keyframes marker-pop {
+  from {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+}
+
+.shade-endpoint-wrap {
+  background: none;
+  border: none;
+}
+.shade-endpoint {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transform: translate(-6px, -6px);
+}
+.shade-endpoint b {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid var(--cream);
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 11px;
+}
+.shade-endpoint i {
+  border-radius: 8px;
+  background: color-mix(in oklab, var(--cream) 92%, transparent);
+  padding: 3px 7px;
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 800;
+  color: var(--ink);
+  box-shadow: 0 4px 10px -6px oklch(0.3 0.05 150 / 60%);
+}
+.shade-endpoint.destination b {
+  background: var(--coral-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

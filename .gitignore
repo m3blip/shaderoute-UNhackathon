@@ -1,0 +1,38 @@
+# secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# python
+.venv/
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.aws-sam/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# data: raw pulls and built layers live in S3, not git
+backend/app/data/sources/raw/
+backend/app/data/sources/layers/
+backend/app/data/sources/enriched/
+backend/app/data/sources/reports/
+*.parquet
+*.tif
+
+# local
+.DS_Store
+*.docx
+.claude/settings.local.json
+
+# Downloaded LiDAR point clouds (provenance stays in git)
+backend/app/data/sources/lidar/*.laz
+backend/app/data/sources/lidar/*.part
+
+# vercel build output
+.vercel/
+**/.vercel/
